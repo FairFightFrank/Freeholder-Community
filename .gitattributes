@@ -1,0 +1,5 @@
+# Preserve validated runtime bytes and report hashes across platforms.
+* -text
+*.png binary
+*.gif binary
+*.sub binary
