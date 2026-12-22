@@ -1,0 +1,73 @@
+name: Bug report
+description: Report a crash, broken feature or unexpected result in Freeholder.
+labels: ["bug", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please [check existing reports](https://github.com/FairFightFrank/Freeholder-Community/issues) first. Give the issue a specific title and report one problem at a time.
+
+        **This report is public.** Remove names, chat, account details, server addresses and local file paths from screenshots and text. Keep raw logs and saves private.
+  - type: input
+    id: versions
+    attributes:
+      label: Freeholder and Barotrauma versions
+      description: Include the Lua for Barotrauma version if you know it. Write "unknown" for anything you can't find.
+      placeholder: Freeholder 0.1.230-dev, Barotrauma 1.15.41.0
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Where did you see the problem?
+      options:
+        - Singleplayer
+        - Co-op host
+        - Co-op client
+        - Dedicated server
+        - Before joining a game or other
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of the mod is affected?
+      options:
+        - Installation, startup or loading
+        - Jobs, skills or talents
+        - Equipment, crafting or combat
+        - Outposts, research or dwellers
+        - Mr. Fixer, contracts or black market
+        - Stealth, disguises or crime
+        - Docking, visiting crews or shore power
+        - Saving, reloading or reconnecting
+        - Other or unsure
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What happened, and what did you expect?
+      description: For co-op, mention if another player saw something different.
+      placeholder: I paid for one battery. After reloading I had two, but my wallet was charged once.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do just before it happened?
+      description: Include the station or contract, any wait, reload or disconnect, and whether it happened again. A best guess is fine.
+      placeholder: |
+        1. Bought a battery from Mr. Fixer.
+        2. Waited one shift before picking it up.
+        3. Reloaded the campaign.
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Other mods and campaign details
+      description: List other mods in load order if possible, and whether this was a new or existing save.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: First console error or cropped screenshot
+      description: Paste a short, redacted excerpt or drag in a cropped image. Check for personal details before submitting.
