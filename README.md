@@ -8,12 +8,14 @@ Build an outpost. Break into someone else's. Try to get the whole crew back to t
 
 Freeholder expands the six original careers and adds four jobs to **Barotrauma with Home & Harbor**. Run a company as a **Freeholder**, board a visiting ship as a **Marauder**, grow crops and raise creatures as a **Farmer**, or put an outpost to work as a **Host**.
 
-**Freeholder will be distributed through the Steam Workshop.** This repository hosts the playtest guide and bug tracker. We'll add the Workshop link here when the listing is available.
+**Playtest candidate · 0.1.271-dev**
+
+This page hosts the guide and bug tracker. Downloads will be on Steam Workshop. We'll add the link here when the listing is available.
 
 ## Getting started
 
 1. Install and enable [Home & Harbor](https://store.steampowered.com/app/3714450/) and [Lua for Barotrauma](https://steamcommunity.com/sharedfiles/filedetails/?id=2559634234) with C# support. Neither dependency is bundled.
-2. When you have access, enable one copy of Freeholder and restart the game. The host and every client need the same build.
+2. When you have access, enable one copy of Freeholder and restart the game. Check that the host and every client are running **0.1.271-dev**.
 3. Start a **fresh campaign** and keep your usual saves separate.
 
 ## Your first contract
@@ -27,6 +29,13 @@ There are nine contracts across six factions. Offers depend on the station layou
 * **Singleplayer** — Buy something just before waiting at the station. Reload twice. Check that the job survived, the purchase arrived once and departure paid once.
 * **Co-op** — Try taking different jobs or buying the last item at the same time. After reconnecting, compare markers, stock, wallets and shore power.
 * **Outposts** — Build and staff Headquarters. Research Miniaturization, reclaim a compact machine and try reinstalling it after a reload.
+* **Station security** — At an advanced station, look for the Head of Security's amber visor and three brass chevrons. During Omega Red, watch whether officers pursue intruders or get stuck at doors.
+
+### If the server slows down
+
+In singleplayer or on the host, open the console with **F3**, run `fhperf record 60` and close the console to resume play. After a minute, use `fhperf last` before leaving the level. For a bad hitch, also check `fhperf slow` and `fhperf memory`.
+
+Include the exact warning, player count and what happened just before the slowdown. A quiet station, an Omega Red firefight and a reactor emergency give us useful comparisons. Crop out anything private before sharing.
 
 ## Reporting a bug
 

@@ -13,7 +13,7 @@ body:
     attributes:
       label: Freeholder and Barotrauma versions
       description: Include the Lua for Barotrauma version if you know it. Write "unknown" for anything you can't find.
-      placeholder: Freeholder 0.1.230-dev, Barotrauma 1.15.41.0
+      placeholder: Freeholder 0.1.271-dev, Barotrauma 1.15.41.0
     validations:
       required: true
   - type: dropdown
@@ -39,6 +39,8 @@ body:
         - Outposts, research or dwellers
         - Mr. Fixer, contracts or black market
         - Stealth, disguises or crime
+        - Security alerts or guard behavior
+        - Slowdowns or server warnings
         - Docking, visiting crews or shore power
         - Saving, reloading or reconnecting
         - Other or unsure
@@ -70,4 +72,4 @@ body:
     id: evidence
     attributes:
       label: First console error or cropped screenshot
-      description: Paste a short, redacted excerpt or drag in a cropped image. Check for personal details before submitting.
+      description: For slowdowns, include the exact warning, player count and a cropped fhperf summary if available. Remove personal details from all text and images.
