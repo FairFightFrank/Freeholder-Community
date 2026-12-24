@@ -1,5 +1,5 @@
 name: Bug report
-description: Report a crash, broken feature or unexpected result in Freeholder.
+description: "Report a crash, broken feature or unexpected result in Freeholder: Life under Europa."
 labels: ["bug", "needs triage"]
 body:
   - type: markdown
@@ -13,7 +13,7 @@ body:
     attributes:
       label: Freeholder and Barotrauma versions
       description: Include the Lua for Barotrauma version if you know it. Write "unknown" for anything you can't find.
-      placeholder: Freeholder 0.1.271-dev, Barotrauma 1.15.41.0
+      placeholder: "Freeholder: Life under Europa 0.1.271-dev, Barotrauma 1.15.41.0"
     validations:
       required: true
   - type: dropdown

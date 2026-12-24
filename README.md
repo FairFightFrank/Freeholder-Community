@@ -1,4 +1,4 @@
-# Freeholder · Barotrauma campaign playtest
+# Freeholder: Life under Europa
 
 **[Report a bug](https://github.com/FairFightFrank/Freeholder-Community/issues/new?template=bug-report.yml)** · [Browse existing reports](https://github.com/FairFightFrank/Freeholder-Community/issues) · [Playtest checklist](#what-to-test)
 
@@ -8,14 +8,14 @@ Build an outpost. Break into someone else's. Try to get the whole crew back to t
 
 Freeholder expands the six original careers and adds four jobs to **Barotrauma with Home & Harbor**. Run a company as a **Freeholder**, board a visiting ship as a **Marauder**, grow crops and raise creatures as a **Farmer**, or put an outpost to work as a **Host**.
 
-**Playtest candidate · 0.1.271-dev**
+**Friends-only playtest · 0.1.271-dev**
 
-This page hosts the guide and bug tracker. Downloads will be on Steam Workshop. We'll add the link here when the listing is available.
+This guide and bug tracker are public. The mod will be available to testers through Steam Workshop.
 
 ## Getting started
 
 1. Install and enable [Home & Harbor](https://store.steampowered.com/app/3714450/) and [Lua for Barotrauma](https://steamcommunity.com/sharedfiles/filedetails/?id=2559634234) with C# support. Neither dependency is bundled.
-2. When you have access, enable one copy of Freeholder and restart the game. Check that the host and every client are running **0.1.271-dev**.
+2. Enable **Freeholder: Life under Europa** and disable any other copy, including **Freeholder — Development Prototype**. Restart the game. Check that the host and every client are running **0.1.271-dev**.
 3. Start a **fresh campaign** and keep your usual saves separate.
 
 ## Your first contract
