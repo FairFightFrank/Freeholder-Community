@@ -12,8 +12,8 @@ body:
     id: versions
     attributes:
       label: Freeholder and Barotrauma versions
-      description: Include the Lua for Barotrauma version if you know it. Write "unknown" for anything you can't find.
-      placeholder: "Freeholder: Life under Europa 0.1.271-dev, Barotrauma 1.15.41.0"
+      description: Check the enabled package in the Mods menu. Include the Lua for Barotrauma version if known. In co-op, mention any difference between host and client.
+      placeholder: "Freeholder Life under Europa 0.1.273, Barotrauma 1.15.41.0"
     validations:
       required: true
   - type: dropdown
@@ -34,6 +34,7 @@ body:
       label: Which part of the mod is affected?
       options:
         - Installation, startup or loading
+        - Controls, keybindings or missing menu labels
         - Jobs, skills or talents
         - Equipment, crafting or combat
         - Outposts, research or dwellers

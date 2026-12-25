@@ -8,15 +8,19 @@ Build an outpost. Break into someone else's. Try to get the whole crew back to t
 
 Freeholder expands the six original careers and adds four jobs to **Barotrauma with Home & Harbor**. Run a company as a **Freeholder**, board a visiting ship as a **Marauder**, grow crops and raise creatures as a **Farmer**, or put an outpost to work as a **Host**.
 
-**Friends-only playtest · 0.1.271-dev**
+**[Steam Workshop · Freeholder playtest](https://steamcommunity.com/sharedfiles/filedetails/?id=3862649975) · 0.1.273**
 
-This guide and bug tracker are public. The mod will be available to testers through Steam Workshop.
+Subscribe on Steam to install Freeholder and receive updates. The Workshop is the only download channel. This repository contains the guide and bug tracker. GitHub’s “Download ZIP” contains no playable mod. If the listing is unavailable to you, access may still be limited during testing.
 
 ## Getting started
 
 1. Install and enable [Home & Harbor](https://store.steampowered.com/app/3714450/) and [Lua for Barotrauma](https://steamcommunity.com/sharedfiles/filedetails/?id=2559634234) with C# support. Neither dependency is bundled.
-2. Enable **Freeholder: Life under Europa** and disable any other copy, including **Freeholder — Development Prototype**. Restart the game. Check that the host and every client are running **0.1.271-dev**.
+2. Enable only the subscribed **Freeholder Life under Europa** package. Disable any local or development copy. Restart the game and check that the host and every client have the same mod version.
 3. Start a **fresh campaign** and keep your usual saves separate.
+
+### If items appear but scripted features are missing
+
+Open the console with **F3** and enter `fhperf`. If it’s missing or gives an error, check that Lua for Barotrauma is running with C# support on both the client and host. Look for the first Freeholder or LuaCs startup error before reporting it. Never post a full log.
 
 ## Your first contract
 
@@ -28,6 +32,7 @@ There are nine contracts across six factions. Offers depend on the station layou
 
 * **Singleplayer** — Buy something just before waiting at the station. Reload twice. Check that the job survived, the purchase arrived once and departure paid once.
 * **Co-op** — Try taking different jobs or buying the last item at the same time. After reconnecting, compare markers, stock, wallets and shore power.
+* **Spectre** — Wear the powered rig, break line of sight and press **Alt+G**. Check the charge beneath your character. Have a teammate approach from beyond three metres, then back away. Compare what each player sees before and after an attack. Change shortcuts in **Mod Options → Freeholder**.
 * **Outposts** — Build and staff Headquarters. Research Miniaturization, reclaim a compact machine and try reinstalling it after a reload.
 * **Station security** — At an advanced station, look for the Head of Security's amber visor and three brass chevrons. During Omega Red, watch whether officers pursue intruders or get stuck at doors.
 
@@ -49,4 +54,4 @@ Reports are public. A cropped screenshot of the first console error helps. Remov
 
 Freeholder is an unofficial, noncommercial modification of Barotrauma by FairFightFrank. Barotrauma and modified game content belong to Undertow Games. Game development by Undertow Games and FakeFish. Some Freeholder sprites and emblems were generated with OpenAI tools and adapted for the game. The cover uses in-game character sprites and an outpost screenshot.
 
-See the [restricted distribution notice](LICENSE). Please share the official listing when available and keep the credits with your copy.
+Please share the [Workshop listing](https://steamcommunity.com/sharedfiles/filedetails/?id=3862649975) and keep the credits with your copy. See the [distribution notice](LICENSE).
